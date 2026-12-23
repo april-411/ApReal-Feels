@@ -1608,7 +1608,7 @@ const MENTORSHIP = {
 };
 
 // JOURNAL: YouTube playlist embed.
-const JOURNAL = { video: "https://www.youtube.com/embed/videoseries?list=PLDD5eyjymZYc" };
+const JOURNAL = { video: "https://www.youtube.com/@IAmApRealFeels" };
 
 // START HERE: three essays, matched by the beginning of the post title. Change these to swap picks.
 const START_HERE = [
@@ -2176,7 +2176,7 @@ function renderMentorship() {
           </p>
 
           <ul class="credential-list">
-            <li><strong>Master of Arts in Management and Leadership</strong> — Webster University graduate.</li>
+            <li><strong>Graduate</strong> — George Herbert Walker School of Business &amp; Technology at Webster University.</li>
             <li><strong>Army Commission</strong> — Columbus State University.</li>
             <li><strong>Leadership experience</strong> — 22 years of Army service and the perspective that comes from building, leading, adapting, and starting again.</li>
           </ul>
@@ -2252,7 +2252,7 @@ function renderStartHere() {
 function renderJournalMedia() {
   const el = document.getElementById('journal-media');
   el.innerHTML = JOURNAL.video
-    ? `<div class="journal-video"><iframe src="${JOURNAL.video}" title="FEELS — The Self-Mastery Journal" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>`
+    ? `<div class="journal-video"><a href="${JOURNAL.video}" target="_blank" rel="noopener" aria-label="Visit Ap Real Feels on YouTube">Visit the YouTube channel</a></div>`
     : `<div class="photo-slot slot-169"><span>Video placeholder<small>Journal walkthrough. Paste the embed link into JOURNAL.video</small></span></div>`;
 }
 
