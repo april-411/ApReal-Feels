@@ -2272,7 +2272,7 @@ function initSubscribe() {
       e.preventDefault();
       const addr = input.value.trim();
       const subject = encodeURIComponent('Add me to your email list');
-      const body = encodeURIComponent('Please add me to your email list: ' + addr);
+      const body = encodeURIComponent('Hi, please add me to the notification list. My email address is: ' + addr);
       window.location.href = 'mailto:' + SITE.email + '?subject=' + subject + '&body=' + body;
       msg.textContent = 'Your email app should open with a message ready to send.';
     });
